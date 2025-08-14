@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ATM Simulator Touchscreen</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="atm">
+        <div class="atm-header">
+            <img src="logo.png" alt="ATM BCA">
+        </div>
+
+        <div class="atm-screen" id="atm-screen">
+            <div class="illustration show" id="illustration">
+                <img src="insert-card.jpeg" alt="illustration" id="illustration-img" />
+            </div>
+            <span class="atm-information" id="atm-information">
+                SILAHKAN MEMASUKKAN KARTU ANDA<br />
+                ----------------<br />
+                PLEASE INSERT YOUR CARD
+            </span>
+            <div class="atm-menu" id="atm-menu">
+                <div class="menu-line">
+                    <span></span>
+                    <span onclick="processMenuSelection('TRANSAKSI TANPA KARTU')">
+                        TRANSAKSI TANPA KARTU &gt;
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <div class="slot-container">
+            <div class="money-slot money-stack-container" id="money-slot"></div>
+
+            <div class="card-slot" id="card-slot">
+                <img src="card.png" class="card" id="atm-card" />
+            </div>
+        </div>
+
+        <div class="keypad">
+            <button>1</button><button>2</button><button>3</button>
+            <button class="cancel">CANCEL</button>
+            <button>4</button><button>5</button><button>6</button>
+            <button class="correction">CLEAR</button>
+            <button>7</button><button>8</button><button>9</button>
+            <button disabled></button>
+            <button disabled></button><button>0</button><button disabled></button>
+            <button class="confirm">ENTER</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
